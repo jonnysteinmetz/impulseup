@@ -724,84 +724,47 @@
 
     <!-- ABA 3 — DEMONSTRAÇÃO -->
     <section class="tab-panel" id="tab-3">
+
       <h1 class="section-title">Demonstração</h1>
       <p class="section-sub">Vídeos da plataforma, orientados aos desafios da Hospital São Vicente</p>
-      <div class="empty-state" id="tab3EmptyState">
+      <div class="empty-state" id="tab3EmptyState" style="display:none;">
         <i class="fa-regular fa-circle-play"></i>
         <h3>Aba liberada após a reunião de Demo</h3>
         <p>O closer vai incluir aqui vídeos curtos mostrando a solução aplicada aos desafios mapeados no Diagnóstico.</p>
       </div>
-      <div id="tab3Content" style="display:none;">
-        <div class="stat-grid" id="tab3ImpactoGrid">
-          <!-- Preenchido pela skill a partir de "impacto" (estrutura-abas.md, Aba 3). Ex:
-               <div class="stat-card"><div class="num">32%</div><div class="label">redução no tempo de ciclo de avaliação</div></div> -->
+      <div id="tab3Content">
+        <div class="stat-grid" id="tab3ImpactoGrid"><div class="stat-card"><div class="num">3.121</div><div class="label">colaboradores ativos no escopo do projeto</div></div><div class="stat-card"><div class="num">6</div><div class="label">desafios do Diagnóstico cobertos na demonstração</div></div><div class="stat-card"><div class="num">Jan/27</div><div class="label">início pretendido do primeiro ciclo na plataforma</div></div></div><div class="label">redução no tempo de ciclo de avaliação</div></div> -->
         </div>
         <div style="overflow-x:auto;margin-bottom:40px;">
           <table class="rfp-table" id="tab3ComparativoTable">
             <thead>
               <tr><th>Situação atual</th><th>Módulo impulseup</th><th>Como fica</th></tr>
             </thead>
-            <tbody>
-              <!-- Preenchido pela skill a partir de "comparativo" (máx. 4 linhas). Ex:
-                   <tr><td>Avaliação só em planilha</td><td class="feat-name">Ciclos de avaliação</td><td>Fluxo 100% digital com lembretes automáticos</td></tr> -->
-            </tbody>
+            <tbody><tr><td>Último ciclo com 20% de adesão, com equipes em várias unidades</td><td class="feat-name">Avaliação de Desempenho</td><td>Avaliação enviada por SMS, WhatsApp e app, acesso sem e-mail corporativo e gestores acompanhando quem já respondeu</td></tr><tr><td>Cada área precisa de critérios próprios, técnicos e comportamentais</td><td class="feat-name">Avaliação de Desempenho</td><td>Competências específicas por área, cargo e liderança, com escala ajustável, em um único ciclo 90 graus</td></tr><tr><td>Dados coletados que não viram desenvolvimento</td><td class="feat-name">PDI</td><td>Gaps da avaliação conectados ao PDI, com biblioteca de ações e apoio de IA na construção do plano</td></tr><tr><td>Sucessão e evidências de desenvolvimento para a acreditação</td><td class="feat-name">Matriz n-Box e Análises</td><td>Matriz n-Box, planejamento de sucessão e histórico de evolução por ciclo, comparável por área e cargo</td></tr></tbody>
           </table>
         </div>
-        <div class="video-grid" id="tab3VideoGrid">
-          <!-- Preenchido pela skill a partir de "videos" (estrutura-abas.md, Aba 3), um .video-card por vídeo.
-               Ver scripts/gerar_video_embed.py::gerar_bloco_video() para a lógica de geração.
-
-               Caso 1 — url_video já veio do closer (link de Drive ou YouTube) e foi reconhecida:
-               <div class="video-card">
-                 <h4>{{titulo}}</h4><p>{{descricao}}</p>
-                 <div class="video-embed-wrap">
-                   <iframe src="{{embed_url}}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-                 </div>
-               </div>
-
-               Caso 2 — url_video veio mas não foi possível gerar embed (ex: link de pasta do Drive,
-               sem permissão de embed): mostrar card de link em vez de iframe.
-               <div class="video-card">
-                 <h4>{{titulo}}</h4><p>{{descricao}}</p>
-                 <div class="video-link-card">
-                   <i class="fa-brands fa-google-drive"></i>
-                   <p>Vídeo disponível para acesso externo</p>
-                   <a href="{{url_video}}" target="_blank" rel="noopener" class="video-link-btn">Assistir vídeo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                 </div>
-               </div>
-
-               Caso 3 — vídeo ainda sem url_video: slot de colagem manual, para o closer colar o link
-               direto no site (fica salvo no localStorage do navegador via saveImage/loadStore).
-               <div class="video-card">
-                 <h4>{{titulo}}</h4><p>{{descricao}}</p>
-                 <div class="video-embed-wrap video-embed-empty" data-video-idx="{{indice}}">
-                   <label class="video-paste-label">
-                     <i class="fa-regular fa-circle-play"></i>
-                     <span>Cole aqui o link do vídeo (YouTube ou Drive)</span>
-                   </label>
-                   <input type="text" class="video-url-input" data-video-idx="{{indice}}" placeholder="https://...">
-                 </div>
-               </div> -->
-        </div>
+        <div class="video-grid" id="tab3VideoGrid"><div class="video-card"><h4>Ciclo de avaliação pelo celular</h4><p>Como o colaborador recebe e responde a avaliação por SMS e WhatsApp, e como o gestor acompanha a adesão da equipe.</p><div class="video-embed-wrap video-embed-empty" data-video-idx="0"><label class="video-paste-label"><i class="fa-regular fa-circle-play"></i><span>Cole aqui o link do vídeo (YouTube ou Drive)</span></label><input type="text" class="video-url-input" data-video-idx="0" placeholder="https://..."></div></div>
+<div class="video-card"><h4>Competências por área e cargo</h4><p>Configuração de um ciclo 90 graus com critérios próprios para cada área do hospital.</p><div class="video-embed-wrap video-embed-empty" data-video-idx="1"><label class="video-paste-label"><i class="fa-regular fa-circle-play"></i><span>Cole aqui o link do vídeo (YouTube ou Drive)</span></label><input type="text" class="video-url-input" data-video-idx="1" placeholder="https://..."></div></div>
+<div class="video-card"><h4>Da avaliação ao PDI</h4><p>Gaps da avaliação viram plano de desenvolvimento, com biblioteca de ações e IA.</p><div class="video-embed-wrap video-embed-empty" data-video-idx="2"><label class="video-paste-label"><i class="fa-regular fa-circle-play"></i><span>Cole aqui o link do vídeo (YouTube ou Drive)</span></label><input type="text" class="video-url-input" data-video-idx="2" placeholder="https://..."></div></div>
+<div class="video-card"><h4>Matriz n-Box e sucessão</h4><p>Visão de potencial e desempenho para planejar sucessão e evidenciar a evolução das pessoas.</p><div class="video-embed-wrap video-embed-empty" data-video-idx="3"><label class="video-paste-label"><i class="fa-regular fa-circle-play"></i><span>Cole aqui o link do vídeo (YouTube ou Drive)</span></label><input type="text" class="video-url-input" data-video-idx="3" placeholder="https://..."></div></div></div>
       </div>
+    
     </section>
 
     <!-- ABA 4 — DIFERENCIAIS IMPULSEUP -->
     <section class="tab-panel" id="tab-4">
+
       <h1 class="section-title">Diferenciais impulseup</h1>
       <p class="section-sub">Comparativo com base nos critérios mais importantes para este projeto</p>
-      <div class="empty-state" id="tab4EmptyState">
+      <div class="empty-state" id="tab4EmptyState" style="display:none;">
         <i class="fa-regular fa-list-check"></i>
         <h3>Aba liberada após a reunião de Diagnóstico</h3>
         <p>Assim que o closer finalizar o diagnóstico, esta aba mostra o comparativo entre a impulseup e os concorrentes identificados na conversa. Se nenhum concorrente específico for mencionado, o comparativo é feito contra "Outras soluções", com resultado mediano.</p>
       </div>
-      <div id="tab4TableWrap" style="margin-top:24px;overflow-x:auto;display:none;">
-        <table class="rfp-table" id="tab4Table">
-          <!-- Preenchido pela skill site-cliente-impulseup a partir da transcrição da reunião de Diagnóstico e de references/rfp-criterios.json.
-               Cada critério exibe sua tag (campo "tags" do JSON) junto ao nome, ex:
-               <tr><td><div class="feat-name">Formatos de avaliação diferentes (90/180/360)</div><span class="feat-tag">Flexível</span></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td>...</tr> -->
-        </table>
+      <div id="tab4TableWrap" style="margin-top:24px;overflow-x:auto;">
+        <table class="rfp-table" id="tab4Table"><thead><tr><th>Critério</th><th class="iup-col">impulseup</th><th>Outras soluções</th></tr></thead><tbody><tr><td><span class="feat-tag">Fácil</span><div class="feat-name">Envio de avaliações por SMS e WhatsApp</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Fácil</span><div class="feat-name">Acesso sem e-mail corporativo</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Liderança</span><div class="feat-name">Gestores podem acompanhar o status das respostas de suas equipes</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Formatos de avaliação diferentes (90/180/360)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Competências específicas e exclusivas (líder, não líder, cargo, área ou outros)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Personalização da escala de resposta (tamanho, valores, nomes), por competência ou grupo</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Conexão de gaps da avaliação com PDI e cursos de desenvolvimento</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Construção de PDI com biblioteca e IA</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Liderança</span><div class="feat-name">Planejamento de carreira e sucessão</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Customização dos eixos da matriz n-Box (flexibilidade total de dimensões)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Calibração de resultados (por quadrante, seção ou competência)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Comparação de resultados por cargo, área, diretoria, etc.</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Comparação de performance e desenvolvimento ao longo do tempo</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Inteligência Artificial para insights automáticos</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Treinamento para gestores</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Equipe de implementação com psicólogos organizacionais</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Atendimento e suporte para o usuário final</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Material consolidado de resultados para diretoria</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr></tbody></table>
       </div>
+    
     </section>
 
     <!-- ABA PILOTO (id interno tab-9, exibida como 05 entre Diferenciais e Aprovação) -->
@@ -827,16 +790,21 @@
 
     <!-- ABA 5 — APROVAÇÃO E PLANO DE AÇÃO -->
     <section class="tab-panel" id="tab-5">
+
       <h1 class="section-title">Aprovação e plano de ação</h1>
       <p class="section-sub">Objetivos de negócio da Hospital São Vicente, o caminho para chegar lá e o estado futuro com a impulseup</p>
-      <div class="empty-state" id="tab5EmptyState">
+      <div class="empty-state" id="tab5EmptyState" style="display:none;">
         <i class="fa-regular fa-clipboard"></i>
         <h3>Aba liberada após a reunião de Diagnóstico</h3>
         <p>Assim que os desafios forem mapeados, esta aba mostra os objetivos de negócio e RH por trás do projeto, o plano de ação com cronograma para chegar lá, e o estado futuro do negócio com a impulseup — pronta para embasar a apresentação à diretoria.</p>
       </div>
-      <div id="tab5PlanoWrap" style="display:none;">
-        <!--OBJETIVOS-->
+      <div id="tab5PlanoWrap">
+        <div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">1</span><div><h3>Engajar as equipes de todas as unidades no ciclo de avaliação</h3><p>Fazer a avaliação chegar a quem está no hospital, nos pontos de atendimento e nas unidades de bairro, inclusive a quem não trabalha no computador.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>O último ciclo teve 20% de adesão, e o ciclo de 2025 foi interrompido após a mudança de gestão.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Um ciclo 90 graus anual com participação ampla das equipes, acompanhado de perto pelo RH e pelos gestores.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Percentual de adesão do ciclo, comparado aos 20% do último ciclo.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Dezembro</span><h4>Alinhamento com os gestores das unidades</h4><p>O DHO apresenta o novo ciclo aos gestores e combina o papel de cada um.</p><span class="objetivo-etapa-resp">Responsável: Hospital São Vicente</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mês 1</span><h4>Base de colaboradores e acessos</h4><p>Carga da base, estrutura de áreas e gestores, e acesso sem e-mail corporativo.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mês 2</span><h4>Comunicação e lançamento</h4><p>Disparo da avaliação por SMS, WhatsApp e app, com lembretes automáticos.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">4</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Durante o ciclo</span><h4>Acompanhamento da adesão</h4><p>Gestores e RH acompanham em tempo real quem já respondeu em cada equipe.</p><span class="objetivo-etapa-resp">Responsável: Hospital São Vicente</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>O DHO enxerga a adesão por área e por gestor durante o ciclo e age antes do prazo acabar, em vez de descobrir a baixa participação no fim.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>As decisões sobre pessoas passam a se apoiar em dados do hospital inteiro, e não em uma amostra de um quinto das equipes.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">2</span><div><h3>Avaliar cada área pelo que de fato importa nela</h3><p>Respeitar as particularidades técnicas e comportamentais de cada setor sem perder a visão única do hospital.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Cada departamento precisa de uma avaliação própria, com competências técnicas e comportamentais diferentes.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Um único ciclo, com competências específicas por área, cargo e liderança, e resultados comparáveis entre setores.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Percentual de áreas com competências próprias configuradas e avaliadas no primeiro ciclo.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mês 1</span><h4>Mapeamento das competências</h4><p>DHO e especialistas da impulseup definem as competências por área, cargo e liderança.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mês 1 a 2</span><h4>Configuração do ciclo 90 graus</h4><p>Formatos, escalas e pesos configurados para cada grupo de avaliados.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mês 2</span><h4>Validação com os gestores</h4><p>Gestores validam os critérios das suas áreas antes do lançamento.</p><span class="objetivo-etapa-resp">Responsável: Hospital São Vicente</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>O DHO administra um ciclo só, com critérios próprios para cada área, e compara resultados por cargo, área e diretoria.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>Avaliações que as equipes reconhecem como justas e que mostram, setor a setor, onde estão as forças e as lacunas do hospital.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">3</span><div><h3>Transformar a avaliação em desenvolvimento comprovado</h3><p>Garantir que cada avaliação gere um plano de ação e que a evolução das pessoas fique documentada, inclusive para a acreditação.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Os dados de avaliação são coletados, mas não se transformam em planos de ação para pessoas e setores.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Cada colaborador avaliado com um PDI ligado aos seus gaps, e a evolução registrada de um ciclo para o outro.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Percentual de avaliados com PDI ativo e relatório de evolução entre ciclos.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Fim do ciclo</span><h4>Calibração e matriz n-Box</h4><p>Resultados calibrados e organizados na matriz n-Box por área.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Após o ciclo</span><h4>Construção dos PDIs</h4><p>Gaps da avaliação viram ações de desenvolvimento, com biblioteca e IA.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Contínuo</span><h4>Sucessão e histórico</h4><p>Planejamento de sucessão e comparação da evolução entre ciclos.</p><span class="objetivo-etapa-resp">Responsável: Hospital São Vicente</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>O DHO passa a ter PDI conectado aos gaps da avaliação e histórico de desempenho e desenvolvimento ao longo do tempo.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>O hospital consegue demonstrar com dados a evolução das suas pessoas, inclusive como evidência no processo de acreditação.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">4</span><div><h3>Fortalecer a liderança e entender o turnover por setor</h3><p>Apoiar líderes que cresceram pela técnica e dar ao RH a leitura de onde e por que o hospital perde pessoas.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Líderes com muitos liderados e pouco tempo precisam de apoio para avaliar e dar feedback, e ainda não há dados sobre quais setores perdem mais pessoas.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Gestores preparados para conduzir o ciclo e resultados por setor que orientem as ações de retenção.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Percentual de gestores treinados que concluíram a avaliação das suas equipes e resultado por setor cruzado com os desligamentos.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Antes do ciclo</span><h4>Treinamento dos gestores</h4><p>Capacitação dos líderes para avaliar, dar feedback e usar a plataforma.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Durante o ciclo</span><h4>Feedback registrado</h4><p>Gestores registram feedbacks ligados às competências avaliadas.</p><span class="objetivo-etapa-resp">Responsável: Hospital São Vicente</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Após o ciclo</span><h4>Leitura por setor</h4><p>Resultados comparados por área e cargo, com insights automáticos de IA.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>O DHO identifica, por setor e por gestor, onde concentrar o desenvolvimento de liderança e as ações de retenção.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>Líderes mais preparados e uma leitura clara de onde agir para reduzir saídas, em vez de reagir depois que elas acontecem.</p></div></div></div></div>
       </div>
+    
     </section>
 
     <!-- ABA 6 — PROCESSO DE IMPLEMENTAÇÃO -->
@@ -911,18 +879,11 @@
     <!-- ABA 8 — PRÓXIMOS PASSOS -->
     <section class="tab-panel" id="tab-8">
 
+
       <h1 class="section-title">Próximos passos</h1>
       <p class="section-sub">Jornada de compra do Hospital São Vicente</p>
-      <div class="timeline">
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">04 dez</span><div><span class="tl-desc">Reunião de Diagnóstico</span><div class="tl-meta">Contexto, desafios e critérios do projeto · Flávia</div></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">07 dez · 14h30</span><div><span class="tl-desc">Demonstração personalizada</span><div class="tl-meta">Ciclo completo de avaliação aplicado aos desafios mapeados · Flávia e Suelen</div></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">08 dez · 11h</span><div><span class="tl-desc">Construção de projeto e proposta</span><div class="tl-meta">Projeto, implantação e proposta · Flávia e Suelen</div></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Apresentação para diretoria</span><div class="tl-meta">Suelen apresenta o projeto à diretoria</div></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Aprovação da proposta</span></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Revisão jurídica</span></div></div>
-        <div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">Janeiro 2027</span><div><span class="tl-desc">Assinatura e kickoff</span></div></div>
-      </div>
-
+      <div class="timeline"><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">04 dez</span><div><span class="tl-desc">Reunião de Diagnóstico</span><div class="tl-meta">Contexto, desafios e critérios do projeto · Flávia</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">07 dez</span><div><span class="tl-desc">Demonstração personalizada</span><div class="tl-meta">Realizada: ciclo completo de avaliação aplicado aos desafios mapeados · Flávia e Suelen</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">08 dez · 11h</span><div><span class="tl-desc">Construção de projeto e proposta</span><div class="tl-meta">Plano de implantação e proposta completa · Flávia, Suelen e impulseup</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">Dezembro</span><div><span class="tl-desc">Alinhamento com os gestores das unidades</span><div class="tl-meta">DHO apresenta o projeto aos gestores · Flávia e Suelen</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Apresentação para diretoria</span><div class="tl-meta">Suelen apresenta o projeto à diretoria e à superintendência</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Aprovação da proposta</span><div class="tl-meta">Aprovação da diretoria e processo de compras do hospital</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">A definir</span><div><span class="tl-desc">Revisão jurídica</span><div class="tl-meta">Minuta de contrato conforme o regulamento de contratos do hospital</div></div></div><div class="tl-item"><span class="tl-dot"></span><span class="tl-date" contenteditable="true">Janeiro 2027</span><div><span class="tl-desc">Assinatura e kickoff</span><div class="tl-meta">Início da implantação</div></div></div></div>
+    
     </section>
 
     </main>
@@ -955,7 +916,24 @@
       "titulo": "Turnover sem diagnóstico"
     }
   ],
-  "objetivos": [],
+  "objetivos": [
+    {
+      "titulo": "Todas as unidades dentro do ciclo",
+      "estadoFuturoResumido": "Adesão acompanhada por área e gestor, com decisões apoiadas em dados do hospital inteiro."
+    },
+    {
+      "titulo": "Cada área avaliada pelo que importa nela",
+      "estadoFuturoResumido": "Um único ciclo com critérios próprios por área e resultados comparáveis entre setores."
+    },
+    {
+      "titulo": "Avaliação que vira desenvolvimento comprovado",
+      "estadoFuturoResumido": "PDI ligado aos gaps e evolução documentada, inclusive para a acreditação."
+    },
+    {
+      "titulo": "Líderes preparados e turnover entendido",
+      "estadoFuturoResumido": "Gestores treinados e leitura por setor de onde agir para reter pessoas."
+    }
+  ],
   "pilaresDestaque": [
     {
       "titulo": "Cada área avaliada pelo que de fato importa nela",
@@ -970,13 +948,95 @@
       "tag": "Inteligente"
     }
   ],
-  "comparativo": null,
+  "comparativo": {
+    "concorrentes": [
+      "Outras soluções"
+    ],
+    "criterios": [
+      {
+        "nome": "Envio de avaliações por SMS e WhatsApp",
+        "tag": "Fácil",
+        "impulseup": true,
+        "porConcorrente": [
+          false
+        ]
+      },
+      {
+        "nome": "Acesso sem e-mail corporativo",
+        "tag": "Fácil",
+        "impulseup": true,
+        "porConcorrente": [
+          true
+        ]
+      },
+      {
+        "nome": "Gestores podem acompanhar o status das respostas de suas equipes",
+        "tag": "Liderança",
+        "impulseup": true,
+        "porConcorrente": [
+          false
+        ]
+      },
+      {
+        "nome": "Competências específicas e exclusivas (líder, não líder, cargo, área ou outros)",
+        "tag": "Flexível",
+        "impulseup": true,
+        "porConcorrente": [
+          true
+        ]
+      },
+      {
+        "nome": "Conexão de gaps da avaliação com PDI e cursos de desenvolvimento",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          true
+        ]
+      },
+      {
+        "nome": "Construção de PDI com biblioteca e IA",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          false
+        ]
+      },
+      {
+        "nome": "Planejamento de carreira e sucessão",
+        "tag": "Liderança",
+        "impulseup": true,
+        "porConcorrente": [
+          true
+        ]
+      },
+      {
+        "nome": "Comparação de resultados por cargo, área, diretoria, etc.",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          false
+        ]
+      },
+      {
+        "nome": "Comparação de performance e desenvolvimento ao longo do tempo",
+        "tag": "Confiável",
+        "impulseup": true,
+        "porConcorrente": [
+          false
+        ]
+      },
+      {
+        "nome": "Treinamento para gestores",
+        "tag": "Atendimento consultivo",
+        "impulseup": true,
+        "porConcorrente": [
+          true
+        ]
+      }
+    ]
+  },
   "investimento": null,
   "cronogramaMacro": [
-    {
-      "data": "04 dez",
-      "titulo": "Reunião de Diagnóstico"
-    },
     {
       "data": "07 dez",
       "titulo": "Demonstração personalizada"
@@ -984,6 +1044,10 @@
     {
       "data": "08 dez",
       "titulo": "Projeto e proposta"
+    },
+    {
+      "data": "A definir",
+      "titulo": "Apresentação para diretoria"
     },
     {
       "data": "Janeiro 2027",
