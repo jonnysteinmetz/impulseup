@@ -515,11 +515,11 @@
         <button data-tab="2" title="Diagnóstico"><span class="num">02</span><span class="label-text">Diagnóstico</span></button>
         <button data-tab="3" title="Demonstração"><span class="num">03</span><span class="label-text">Demonstração</span></button>
         <button data-tab="4" title="Diferenciais impulseup"><span class="num">04</span><span class="label-text">Diferenciais impulseup</span></button>
-        <button data-tab="9" title="Teste guiado"><span class="num">05</span><span class="label-text">Teste guiado</span></button>
-        <button data-tab="5" title="Aprovação e plano de ação"><span class="num">06</span><span class="label-text">Aprovação e plano de ação</span></button>
-        <button data-tab="6" title="Processo de implementação"><span class="num">07</span><span class="label-text">Processo de implementação</span></button>
-        <button data-tab="7" title="Proposta comercial"><span class="num">08</span><span class="label-text">Proposta comercial</span></button>
-        <button data-tab="8" title="Próximos passos"><span class="num">09</span><span class="label-text">Próximos passos</span></button>
+        <button data-tab="9" title="Teste guiado" style="display:none;"><span class="num">05</span><span class="label-text">Teste guiado</span></button>
+        <button data-tab="5" title="Aprovação e plano de ação"><span class="num">05</span><span class="label-text">Aprovação e plano de ação</span></button>
+        <button data-tab="6" title="Processo de implementação"><span class="num">06</span><span class="label-text">Processo de implementação</span></button>
+        <button data-tab="7" title="Proposta comercial"><span class="num">07</span><span class="label-text">Proposta comercial</span></button>
+        <button data-tab="8" title="Próximos passos"><span class="num">08</span><span class="label-text">Próximos passos</span></button>
         <button type="button" id="exportExecHtmlBtn" class="export-exec-btn" title="Resumo executivo (HTML)">
           <i class="fa-regular fa-file-code"></i> <span class="label-text">Resumo executivo (HTML)</span>
         </button>
@@ -819,17 +819,13 @@
     <section class="tab-panel" id="tab-4">
       <h1 class="section-title">Diferenciais impulseup</h1>
       <p class="section-sub">Comparativo com base nos critérios mais importantes para este projeto</p>
-      <div class="empty-state" id="tab4EmptyState">
+      <div class="empty-state" id="tab4EmptyState" style="display:none;">
         <i class="fa-regular fa-list-check"></i>
         <h3>Aba liberada após a reunião de Diagnóstico</h3>
         <p>Assim que o closer finalizar o diagnóstico, esta aba mostra o comparativo entre a impulseup e os concorrentes identificados na conversa. Se nenhum concorrente específico for mencionado, o comparativo é feito contra "Outras soluções", com resultado mediano.</p>
       </div>
-      <div id="tab4TableWrap" style="margin-top:24px;overflow-x:auto;display:none;">
-        <table class="rfp-table" id="tab4Table">
-          <!-- Preenchido pela skill site-cliente-impulseup a partir da transcrição da reunião de Diagnóstico e de references/rfp-criterios.json.
-               Cada critério exibe sua tag (campo "tags" do JSON) junto ao nome, ex:
-               <tr><td><div class="feat-name">Formatos de avaliação diferentes (90/180/360)</div><span class="feat-tag">Flexível</span></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td>...</tr> -->
-        </table>
+      <div id="tab4TableWrap" style="margin-top:24px;overflow-x:auto;">
+        <table class="rfp-table" id="tab4Table"><thead><tr><th>Critério</th><th class="iup-col">impulseup</th><th>Gupy</th><th>Sólides</th></tr></thead><tbody><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Formatos de avaliação diferentes (90/180/360)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Competências específicas e exclusivas (líder, não líder, cargo, área ou outros)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Avaliação de consenso</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Indicação de pares pelo usuário, gestor, administrador ou aleatório</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Indicação automática de pares baseado em critérios personalizados</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Criação de campos customizados para análises e filtros</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Liderança</span><div class="feat-name">Gestores podem acompanhar o status das respostas de suas equipes</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Fácil</span><div class="feat-name">Envio de avaliações por SMS e WhatsApp</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Conexão automática entre Metas, OKRs e Avaliação</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Cruzamento automático de Avaliação e Metas</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Customização dos eixos da matriz n-Box (flexibilidade total de dimensões)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Calibração de resultados (por quadrante, seção ou competência)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Liderança</span><div class="feat-name">Planejamento de carreira e sucessão</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Fácil</span><div class="feat-name">Perfil 360 (todas as informações do colaborador em uma única página)</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Comparação de resultados por cargo, área, diretoria, etc.</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Comparação de performance e desenvolvimento ao longo do tempo</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr><tr><td><span class="feat-tag">Flexível</span><div class="feat-name">Importação de dados externos</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Inteligência Artificial para insights automáticos</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Liderança</span><div class="feat-name">Metas compartilhadas</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Confiável</span><div class="feat-name">Remuneração variável, calculado através de metas, avaliação, fórmulas etc.</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Inteligente</span><div class="feat-name">Conexão de gaps da avaliação com PDI e cursos de desenvolvimento</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Equipe de implementação com psicólogos organizacionais</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Atendimento consultivo</span><div class="feat-name">Atendimento e suporte para o usuário final</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-xmark icon-no"></i></td></tr><tr><td><span class="feat-tag">Fácil</span><div class="feat-name">Acesso sem e-mail corporativo</div></td><td class="iup-col check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td><td class="check-cell"><i class="fa-solid fa-check icon-yes"></i></td></tr></tbody></table>
       </div>
     </section>
 
@@ -858,13 +854,17 @@
     <section class="tab-panel" id="tab-5">
       <h1 class="section-title">Aprovação e plano de ação</h1>
       <p class="section-sub">Objetivos de negócio da Hospital Moinhos de Vento, o caminho para chegar lá e o estado futuro com a impulseup</p>
-      <div class="empty-state" id="tab5EmptyState">
+      <div class="empty-state" id="tab5EmptyState" style="display:none;">
         <i class="fa-regular fa-clipboard"></i>
         <h3>Aba liberada após a reunião de Diagnóstico</h3>
         <p>Assim que os desafios forem mapeados, esta aba mostra os objetivos de negócio e RH por trás do projeto, o plano de ação com cronograma para chegar lá, e o estado futuro do negócio com a impulseup — pronta para embasar a apresentação à diretoria.</p>
       </div>
-      <div id="tab5PlanoWrap" style="display:none;">
-        <!--OBJETIVOS-->
+      <div id="tab5PlanoWrap">
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">1</span><div><h3>Gestores conduzindo o desempenho do próprio time</h3><p>Dar a cada liderança a visão completa das suas pessoas, para que o acompanhamento do ciclo deixe de depender da consultoria interna.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Avaliações, metas, PDI e Nine Box ficam em telas separadas. A consultoria interna gera relatórios em Excel para saber quem está pendente e cobra avaliação, feedback e PDI gestor por gestor.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Cada gestor enxerga, numa única tela, as pendências do time e o histórico de cada pessoa entre ciclos, e acompanha o andamento sem precisar acionar o BP.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Avaliações concluídas no prazo sem cobrança manual da consultoria e fim dos relatórios paralelos em Excel para controle de pendências.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Jan/27</span><h4>Integração com a Senior</h4><p>Carga automática de colaboradores, gestores e áreas, com campos como turno, unidade e BP.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Jan a fev/27</span><h4>Visão única do colaborador</h4><p>Configuração do perfil com avaliações, metas, PDI e Nine Box de cada pessoa, acessível ao gestor.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Antes de cada ciclo</span><h4>Treinamento dos gestores</h4><p>Capacitação das lideranças para acompanhar o time e usar a plataforma.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">4</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Durante os ciclos</span><h4>Acompanhamento pelo próprio gestor</h4><p>Gestores acompanham o status das respostas do time, e a consultoria leva os dados prontos aos fóruns com a direção.</p><span class="objetivo-etapa-resp">Responsável: Hospital Moinhos de Vento</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>A consultoria interna deixa de cobrar gestor por gestor e usa o tempo nos fóruns de gestão de pessoas com a direção, com os dados já prontos na plataforma.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>Lideranças que conhecem a evolução das suas pessoas e decidem sobre elas com informação, em todas as unidades do hospital.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">2</span><div><h3>Decisões de talento e retenção apoiadas em dados</h3><p>Cruzar desempenho, metas, PDI e movimentações para saber quem o hospital não pode perder e onde investir.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Para saber se quem sai voluntariamente é talento ou não, o time monta o cruzamento à mão. Competências, metas, absenteísmo e PDI não conversam entre si.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Avaliação, metas e dados externos, como desligamentos e absenteísmo, analisados juntos por área, núcleo, turno e BP, com apoio de IA.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Análises de talento e retenção levadas aos fóruns com a direção direto da plataforma, sem montagem manual.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Jan/27</span><h4>Campos de análise</h4><p>Definição dos campos customizados usados nos filtros, como turno, unidade, núcleo e BP.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Fev/27</span><h4>Importação de dados externos</h4><p>Carga de dados como desligamentos e absenteísmo para cruzar com os resultados de desempenho.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Após cada ciclo</span><h4>Analytics e insights de IA</h4><p>Resultados comparados por cargo, área e diretoria, com insights automáticos para RH e gestores.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">4</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Contínuo</span><h4>Carreira e sucessão</h4><p>Planejamento de carreira e sucessão a partir dos resultados, com foco nas posições críticas.</p><span class="objetivo-etapa-resp">Responsável: Hospital Moinhos de Vento</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>People Analytics e consultoria identificam rapidamente quem são os talentos em risco por área, núcleo ou BP, sem montar o quebra-cabeça em planilha.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>O hospital direciona retenção e desenvolvimento aos talentos e às posições críticas, com decisões que se sustentam em dados diante da direção.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">3</span><div><h3>Um ciclo de desempenho integrado, das metas ao reconhecimento</h3><p>Conectar metas, competências e potencial no mesmo ciclo, para que calibragem, mérito e remuneração variável usem a mesma base.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>As metas são desdobradas fora do sistema e as compartilhadas não se correlacionam com os resultados. Quem não concluiu uma etapa fica fora da calibragem, e a remuneração variável já foi tentada na plataforma atual sem sucesso.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Metas individuais, coletivas e compartilhadas com pesos e cálculo automático, cruzadas com competências e potencial no Nine Box, e os programas de remuneração variável apurados sobre esses resultados.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Elegíveis chegando à calibragem com todas as etapas concluídas e programas de remuneração variável apurados na plataforma, sem cálculo paralelo.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Jan a fev/27</span><h4>Estrutura de metas 2027</h4><p>Desdobramento das metas organizacionais, coletivas e individuais, com pesos e metas compartilhadas.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mar/27</span><h4>Metas 2027 na nova plataforma</h4><p>Ciclo de metas lançado, com acompanhamento de progresso e fluxo de aprovação.</p><span class="objetivo-etapa-resp">Responsável: Hospital Moinhos de Vento</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Mar a abr/27</span><h4>Programas de remuneração variável</h4><p>Configuração das regras do programa institucional e do programa executivo, rodando em paralelo.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">4</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Nov/27</span><h4>Competências, potencial e calibragem</h4><p>Ciclo de competências e potencial com cruzamento automático de avaliação e metas no Nine Box e calibração dos resultados.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>O DHO calibra com todos os elegíveis e enxerga metas, competências e potencial na mesma base, sem conferir Excel para descobrir quem ficou de fora.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>Mérito, promoções e remuneração variável passam a refletir o desempenho real, com regras claras para colaboradores e executivos.</p></div></div></div></div>
+<div class="objetivo-card"><div class="objetivo-header"><span class="objetivo-num">4</span><div><h3>Toda a operação avaliada e desenvolvida com justiça</h3><p>Levar o ciclo a toda a operação, da enfermagem à higienização, com pares que convivem de verdade e desenvolvimento para todos.</p></div></div><div class="objetivo-body"><div class="objetivo-compare-col"><div class="objetivo-compare-box atual"><span class="objetivo-compare-label">Situação atual</span><p>Cerca de 10% do time não usa computador. Na enfermagem, a indicação de pares depende de planilha e do ajuste de cada gestor, e o PDI fica restrito aos talentos do Nine Box.</p></div><div class="objetivo-compare-box meta"><span class="objetivo-compare-label">Meta</span><p>Acesso sem e-mail corporativo, avaliações por SMS e WhatsApp, pares indicados por critérios como turno e unidade, e PDI conectado aos gaps da avaliação para todos.</p></div><div class="objetivo-indicador"><span class="objetivo-indicador-label">Indicador de sucesso</span><p>Adesão ao ciclo nas equipes operacionais e percentual de colaboradores com PDI ativo.</p></div></div><div class="objetivo-plan-col"><div class="objetivo-etapas-title">Plano de ação</div><div class="objetivo-etapas"><div class="objetivo-etapa"><span class="objetivo-etapa-dot">1</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Fev/27</span><h4>Acesso para quem não usa computador</h4><p>Acesso sem e-mail corporativo e envio das avaliações por SMS e WhatsApp.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">2</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Antes do ciclo de competências</span><h4>Regras de indicação de pares</h4><p>Critérios por turno, unidade e área configurados, com validação do gestor.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">3</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Durante o ciclo</span><h4>Suporte ao usuário final</h4><p>Colaboradores e gestores com atendimento direto da impulseup na plataforma.</p><span class="objetivo-etapa-resp">Responsável: impulseup</span></div></div><div class="objetivo-etapa"><span class="objetivo-etapa-dot">4</span><span class="objetivo-etapa-line"></span><div class="objetivo-etapa-content"><span class="objetivo-etapa-period">Após o ciclo</span><h4>PDI para todos</h4><p>Gaps da avaliação conectados ao PDI e às ações de desenvolvimento de cada pessoa.</p><span class="objetivo-etapa-resp">Responsável: conjunta</span></div></div></div></div></div><div class="approval-outcome"><div class="approval-outcome-title">Estado futuro</div><div class="approval-outcome-grid"><div class="approval-stage futuro"><span class="approval-stage-label">Para o RH</span><p>A consultoria deixa de montar a planilha de pares e de ser suporte de processo, e passa a acompanhar o desenvolvimento de toda a operação.</p></div><div class="approval-stage negocio"><span class="approval-stage-label">Para o negócio</span><p>Uma avaliação reconhecida como justa por quem está na assistência e no apoio, com desenvolvimento chegando além dos talentos.</p></div></div></div></div>
+
       </div>
     </section>
 
@@ -873,14 +873,14 @@
       <h1 class="section-title">Processo de implementação</h1>
       <p class="section-sub">Como será a jornada de implementação da Hospital Moinhos de Vento com a impulseup</p>
 
-      <div class="empty-state" id="tab6EmptyState">
+      <div class="empty-state" id="tab6EmptyState" style="display:none;">
         <i class="fa-regular fa-map"></i>
         <h3>Aba liberada após o closer confirmar cluster, módulos e Weeklies (se Enterprise)</h3>
         <p>Assim que o cluster de implementação (Low/Mid, High ou Enterprise) e os módulos da proposta forem confirmados, esta aba mostra a cadeia de implementação de cada módulo: etapas e responsáveis do nosso lado.</p>
       </div>
 
-      <div id="tab6ProcessWrap" style="display:none;">
-        <!--IMPL_PROCESSO-->
+      <div id="tab6ProcessWrap">
+<div class="impl-processo" data-cluster="enterprise"><div class="impl-suporte-note"><b>Suporte técnico</b> acompanha toda a jornada de implementação, do início ao fim — seu papel é garantir que tudo funcione conforme previsto, por isso não aparece preso a uma etapa específica.</div><div class="impl-weeklies-note"><b>Weeklies de Acompanhamento incluído neste plano.</b> Reuniões semanais dedicadas com o gerente de contas para acelerar resultado e manter o projeto sempre em evolução.</div><div class="impl-rows"><div class="impl-row"><div class="impl-row-label"><span class="impl-dot"></span>Jornada Inicial</div><div class="impl-chain"><div class="impl-step-unit"><div class="impl-box">Planejamento Inicial</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Coleta Cronograma</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Workshop Sistema</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Estratégia 1º Acesso</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Apresentação Geral</div><span class="role-tag role-csi">CSI</span></div></div></div><div class="impl-row"><div class="impl-row-label"><span class="impl-dot"></span>Avaliação de Desempenho</div><div class="impl-chain"><div class="impl-step-unit"><div class="impl-box">Coleta de Requisitos</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação e Testes</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação Final</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Envio e Acompanhamento</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-handoff-divider"></div><div class="impl-step-unit"><div class="impl-box">Relatórios e PDI's</div><span class="role-tag role-gerente">Gerente de contas</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Nine-box e Sucessão</div><span class="role-tag role-gerente">Gerente de contas</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Analytics</div><span class="role-tag role-gerente">Gerente de contas</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Apresentação de Resultados</div><span class="role-tag role-gerente">Gerente de contas</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box impl-box-weeklies">Weeklies de Acompanhamento</div><span class="role-tag role-gerente">Gerente de contas</span><div class="impl-tag-weeklies">Weeklies</div></div></div></div><div class="impl-row"><div class="impl-row-label"><span class="impl-dot"></span>Gestão de Metas</div><div class="impl-chain"><div class="impl-step-unit"><div class="impl-box">Coleta de Requisitos</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação e Testes</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação Final</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Liberação</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-handoff-divider"></div><div class="impl-step-unit"><div class="impl-box">Checkpoint de Metas</div><span class="role-tag role-gerente">Gerente de contas</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box impl-box-weeklies">Weeklies de Acompanhamento</div><span class="role-tag role-gerente">Gerente de contas</span><div class="impl-tag-weeklies">Weeklies</div></div></div></div><div class="impl-row"><div class="impl-row-label"><span class="impl-dot"></span>RV</div><div class="impl-chain"><div class="impl-step-unit"><div class="impl-box">Coleta de Requisitos</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação e Testes</div><span class="role-tag role-consultor">Consultor de implementação</span></div><div class="impl-arrow">&rarr;</div><div class="impl-step-unit"><div class="impl-box">Validação Final</div><span class="role-tag role-consultor">Consultor de implementação</span></div></div></div></div></div>
         <div class="impl-legend">
           <div class="impl-legend-item"><span class="impl-legend-dot" style="background:#CC0088;"></span>Consultor de implementação</div>
           <div class="impl-legend-item"><span class="impl-legend-dot" style="background:#4B4B8A;"></span>CSI</div>
@@ -976,7 +976,24 @@
       "numero": "10% do time sem computador"
     }
   ],
-  "objetivos": [],
+  "objetivos": [
+    {
+      "titulo": "Cada gestor à frente do próprio time",
+      "estadoFuturoResumido": "Lideranças acompanham pendências e evolução das pessoas numa tela, e a consultoria foca nos fóruns com a direção."
+    },
+    {
+      "titulo": "Talentos e retenção decididos com dados",
+      "estadoFuturoResumido": "Desempenho, metas e desligamentos cruzados por área, núcleo e BP, com apoio de IA."
+    },
+    {
+      "titulo": "Um só ciclo, das metas ao reconhecimento",
+      "estadoFuturoResumido": "Calibragem com todos os elegíveis, e mérito e remuneração variável sobre a mesma base."
+    },
+    {
+      "titulo": "Toda a operação dentro do ciclo",
+      "estadoFuturoResumido": "Acesso sem computador, pares que convivem de verdade e PDI para todos."
+    }
+  ],
   "pilaresDestaque": [
     {
       "titulo": "Toda a operação participa do ciclo",
@@ -991,7 +1008,104 @@
       "tag": "Confiável"
     }
   ],
-  "comparativo": null,
+  "comparativo": {
+    "concorrentes": [
+      "Gupy",
+      "Sólides"
+    ],
+    "criterios": [
+      {
+        "nome": "Perfil completo do colaborador numa única página",
+        "tag": "Fácil",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          true
+        ]
+      },
+      {
+        "nome": "Gestor acompanha o status das respostas do time",
+        "tag": "Liderança",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Cruzamento automático de avaliação e metas",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Conexão automática entre metas e avaliação",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Calibração de resultados",
+        "tag": "Confiável",
+        "impulseup": true,
+        "porConcorrente": [
+          true,
+          false
+        ]
+      },
+      {
+        "nome": "Indicação automática de pares por critérios próprios",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Avaliações por SMS e WhatsApp",
+        "tag": "Fácil",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Remuneração variável calculada na plataforma",
+        "tag": "Confiável",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          false
+        ]
+      },
+      {
+        "nome": "Evolução das pessoas ao longo dos ciclos",
+        "tag": "Confiável",
+        "impulseup": true,
+        "porConcorrente": [
+          false,
+          true
+        ]
+      },
+      {
+        "nome": "IA para insights automáticos",
+        "tag": "Inteligente",
+        "impulseup": true,
+        "porConcorrente": [
+          true,
+          false
+        ]
+      }
+    ]
+  },
   "investimento": null,
   "cronogramaMacro": [
     {
