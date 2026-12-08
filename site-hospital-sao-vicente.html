@@ -830,41 +830,17 @@
 
     <!-- ABA 7 — PROPOSTA COMERCIAL -->
     <section class="tab-panel" id="tab-7">
+
       <h1 class="section-title">Proposta comercial</h1>
       <p class="section-sub">Investimento para a Hospital São Vicente</p>
 
-      <div class="empty-state" id="tab7EmptyState">
+      <div class="empty-state" id="tab7EmptyState" style="display:none;">
         <i class="fa-regular fa-file-invoice-dollar"></i>
         <h3>Aba liberada após o closer informar a proposta comercial</h3>
         <p>Assim que o closer passar os valores definidos na ferramenta de precificação da impulseup, esta aba mostra o investimento, os módulos e serviços incluídos e o detalhamento de valores.</p>
       </div>
 
-      <div id="tab7ProposalWrap" style="display:none;">
-        <div class="investment-hero">
-          <div class="label">Investimento mensal</div>
-          <div class="value">R$ 12.400/mês</div>
-        </div>
-        <p class="investment-hero-meta">Investimento total do contrato: R$ 148.800 · Validade da proposta: 15 dias · Duração do contrato: 12 meses</p>
-
-        <div class="block-title"><i class="fa-regular fa-layer-group"></i>Módulos e serviços incluídos</div>
-        <div class="module-list">
-          <div class="module-row">
-            <div class="module-row-main"><h4>Avaliação de Desempenho</h4><p>Ciclos completos com nine-box e PDI integrado.</p></div>
-            <div class="module-row-users">500 usuários</div>
-          </div>
-          <div class="module-row">
-            <div class="module-row-main"><h4>Plano de Serviço III</h4><p>Implementação assistida por especialista em DHO.</p></div>
-            <div class="module-row-users"></div>
-          </div>
-        </div>
-
-        <div class="block-title"><i class="fa-regular fa-table"></i>Detalhamento de valores</div>
-        <table class="rfp-table" id="proposalValuesTable">
-          <tr><th>Item</th><th>Usuários</th><th>Valor unitário</th><th>Valor mensal</th><th>Observação</th></tr>
-          <tr><td><div class="feat-name">Avaliação de Desempenho</div></td><td class="check-cell">500</td><td class="check-cell">R$ 22,00</td><td class="check-cell">R$ 11.000,00</td><td class="check-cell">—</td></tr>
-          <tr><td><div class="feat-name">Plano de Serviço III</div></td><td class="check-cell">—</td><td class="check-cell">R$ 16.800,00</td><td class="check-cell">—</td><td class="check-cell">Cobrança única</td></tr>
-          <tr><td colspan="4" style="text-align:right;font-weight:600;">Total do contrato (12 meses)</td><td class="check-cell" style="font-weight:700;color:var(--color-primary);">R$ 148.800</td></tr>
-        </table>
+      <div id="tab7ProposalWrap"><div class="investment-hero"><div class="label">Parcela mensal (12x, com impostos)</div><div class="value">R$ 18.312,82</div></div><p class="investment-hero-meta">Investimento total do contrato: R$ 219.753,87 · Validade da proposta: 23/12/2026 · Duração do contrato: 12 meses</p><div class="block-title"><i class="fa-regular fa-layer-group"></i>Módulos e serviços incluídos</div><div class="module-list"><div class="module-row"><div class="module-row-main"><h4>Avaliação de Desempenho</h4><p>Ciclos de avaliação com competências por área, cargo e liderança, matriz n-Box e PDI conectado aos gaps.</p></div><div class="module-row-users">3.121 créditos</div></div><div class="module-row"><div class="module-row-main"><h4>Desenvolvimento</h4><p>PDI, feedbacks, reuniões, gamificação e iniciativas de desenvolvimento.</p></div><div class="module-row-users">3.121 usuários</div></div><div class="module-row"><div class="module-row-main"><h4>Plano de Serviço Enterprise</h4><p>Implementação com consultor de implementação e acompanhamento do gerente de contas.</p></div><div class="module-row-users"></div></div><div class="module-row"><div class="module-row-main"><h4>Integração com o sistema de folha</h4><p>Integração da base de colaboradores com a folha do hospital.</p></div><div class="module-row-users"></div></div><div class="module-row"><div class="module-row-main"><h4>Treinamento com gestores</h4><p>Capacitação das lideranças para conduzir o ciclo e dar feedback.</p></div><div class="module-row-users">4 horas</div></div></div><div class="block-title"><i class="fa-regular fa-table"></i>Detalhamento de valores</div><table class="rfp-table" id="proposalValuesTable"><tr><th>Item</th><th>Quantidade</th><th>Valor unitário</th><th>Valor</th><th>Observação</th></tr><tr><td><div class="feat-name">Avaliação de Desempenho (créditos)</div></td><td class="check-cell">3.121 créditos</td><td class="check-cell">R$ 51,06</td><td class="check-cell">R$ 159.358,26</td><td class="check-cell">Licença do ciclo</td></tr><tr><td><div class="feat-name">Desenvolvimento</div></td><td class="check-cell">3.121 usuários</td><td class="check-cell">Incluso</td><td class="check-cell">Incluso</td><td class="check-cell">Sem custo</td></tr><tr><td><div class="feat-name">Plano de Serviço Enterprise</div></td><td class="check-cell">1 projeto</td><td class="check-cell">R$ 17.529,41</td><td class="check-cell">R$ 17.529,41</td><td class="check-cell">Implementação</td></tr><tr><td><div class="feat-name">Integração com o sistema de folha</div></td><td class="check-cell">1 integração</td><td class="check-cell">R$ 15.000,00</td><td class="check-cell">R$ 15.000,00</td><td class="check-cell">Serviço</td></tr><tr><td><div class="feat-name">Treinamento com gestores</div></td><td class="check-cell">4 horas</td><td class="check-cell">R$ 500,00/hora</td><td class="check-cell">R$ 2.000,00</td><td class="check-cell">Serviço</td></tr><tr><td colspan="4" style="text-align:right;font-weight:600;">Valor líquido do contrato</td><td class="check-cell">R$ 193.887,67</td></tr><tr><td colspan="4" style="text-align:right;font-weight:600;">ISS (2%)</td><td class="check-cell">R$ 3.956,89</td></tr><tr><td colspan="4" style="text-align:right;font-weight:600;">CBS (11,3%)</td><td class="check-cell">R$ 21.909,31</td></tr><tr><td colspan="4" style="text-align:right;font-weight:600;">Investimento total com impostos (12 meses)</td><td class="check-cell" style="font-weight:700;color:var(--color-primary);">R$ 219.753,87</td></tr></table>
 
         <label class="proposal-upload-slot" id="proposalSlot" style="margin-top:24px;">
           <div id="proposalPlaceholder">
@@ -874,6 +850,7 @@
           <input type="file" accept="image/*" id="proposalInput">
         </label>
       </div>
+    
     </section>
 
     <!-- ABA 8 — PRÓXIMOS PASSOS -->
@@ -1035,7 +1012,10 @@
       }
     ]
   },
-  "investimento": null,
+  "investimento": {
+    "parcelaValor": "12x R$ 18.312,82",
+    "duracaoContrato": "12 meses"
+  },
   "cronogramaMacro": [
     {
       "data": "07 dez",
